@@ -1,0 +1,9 @@
+{
+  "name": "owcms",
+  "version": "0.1.0",
+  "description": "Run the content of an owCms site with any MCP-capable agent: write and translate pages, review SEO, draft replies to requests and fix site health findings. Every change is a draft a person reviews.",
+  "author": {
+    "name": "owCms"
+  },
+  "license": "MIT"
+}

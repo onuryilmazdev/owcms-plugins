@@ -1,0 +1,9 @@
+{
+  "name": "owcms-site",
+  "version": "0.1.0",
+  "description": "Build and maintain a website on owCms: theme, blocks, content through MCP, verification and release preparation.",
+  "author": {
+    "name": "owCms"
+  },
+  "license": "MIT"
+}

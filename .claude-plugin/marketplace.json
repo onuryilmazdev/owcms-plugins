@@ -1,0 +1,21 @@
+{
+  "name": "owcms",
+  "owner": {
+    "name": "owCms"
+  },
+  "metadata": {
+    "description": "Plugins for working with owCms, a self-hosted multi-site headless CMS: content tools for the people who run a site and build skills for the agents that create one."
+  },
+  "plugins": [
+    {
+      "name": "owcms",
+      "source": "./plugins/owcms",
+      "description": "Run the content of an owCms site with any MCP-capable agent: write and translate pages, review SEO, draft replies to requests and fix site health findings. Every change is a draft a person reviews."
+    },
+    {
+      "name": "owcms-site",
+      "source": "./plugins/owcms-site",
+      "description": "Build and maintain a website on owCms: theme, blocks, content through MCP, verification and release preparation."
+    }
+  ]
+}

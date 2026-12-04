@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "owcms": {
+      "type": "http",
+      "url": "${OWCMS_ENDPOINT}/api/mcp"
+    }
+  }
+}
